@@ -1,0 +1,32 @@
+SELECT CustomerName,City FROM Customers
+SELECT * FROM Customers;
+SELECT DISTINCT Country FROM Customers;
+SELECT City FROM Customers;
+SELECT * FROM Products WHERE Price > 50;
+SELECT * FROM Orders WHERE OrderID = 10248;
+SELECT * FROM Customers WHERE Country = 'Germany';
+SELECT * FROM Employees WHERE HireDate > '1993';
+SELECT * FROM Customers WHERE CustomerName LIKE 'B%';
+SELECT *FROM ProductsWHERE CategoryID = 1;
+SELECT TOP 5 *FROM Customers;
+SELECT TOP 10 *FROM Products;
+SELECT DISTINCT City FROM Customers;
+SELECT *FROM Orders WHERE ShipName = 'United Packages';
+SELECT *FROM Customers WHERE CustomerID LIKE 'A%';
+SELECT *FROM Products WHERE Price BETWEEN 10 AND 20;
+SELECT *FROM Orders WHERE OrderDate IS NULL;
+SELECT *FROM Employees WHERE LastName = 'Davolio';
+SELECT *FROM Customers WHERE Country IN ('Germany', 'France');
+SELECT *FROM Customers WHERE Country <> 'UK';
+
+SELECT *FROM Customers WHERE CustomerName LIKE '%s';
+SELECT *FROM Customers WHERE CustomerName LIKE '%on%';
+SELECT *FROM Customers WHERE Country IN ('Germany', 'France', 'UK');
+SELECT *FROM Products WHERE Price BETWEEN 10 AND 50;
+SELECT *FROM Products WHERE Price NOT BETWEEN 10 AND 50;
+SELECT *FROM Customers WHERE Country = 'Germany' AND City = 'Berlin';
+SELECT *FROM Customers WHERE City = 'Berlin'   OR City = 'Paris';
+SELECT *FROM Customers  WHERE NOT Country = 'Germany';
+SELECT *FROM Customers WHERE City IS NULL;
+SELECT *FROM Customers WHERE City IS NOT NULL;
+SELECT *FROM Products WHERE Price >= 50;
